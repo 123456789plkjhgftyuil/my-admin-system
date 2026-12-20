@@ -6,3 +6,9 @@
 2. **State-remote rate limiting:** `GetAdminStateRemote` now enforces a per-player 50 ms cooldown and clears the player's rate-limit state when they leave.
 3. **Player data cleanup:** `AdminServer` clears `warnCache`, `staffNotesCache`, and `customDisplayNames` entries for departing players.
 4. **Duplicate player initialization guard:** A shared initializer and `processedPlayers` table prevent a joining player from being initialized both by `PlayerAdded` and the initial `Players:GetPlayers()` scan.
+
+## Configurable JR TopbarPlus icon
+
+- Added saved Topbar icon image and label settings, defaulting to asset ID `125528809814484` and label `JR`.
+- Numeric image IDs are normalized to `rbxassetid://<id>`; supported full asset URI forms are retained, with invalid or blank values falling back to the defaults.
+- Added live Settings controls that update the active TopbarPlus icon immediately, plus server-side sanitization and persistence for both values.
