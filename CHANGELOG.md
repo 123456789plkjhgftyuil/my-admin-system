@@ -3,6 +3,8 @@
 ## F3X visual refresh and configurable Admin UI corners
 
 - Refreshed the embedded F3X dock, tool palette, selection controls, tooltips, About pane, manual window, and export dialog with more spacious layouts, a consistent dark palette, clearer hierarchy, and hover/active feedback while preserving tool actions and behavior.
+- Added a F3X Misc settings panel for visible tool rows, tool size, RGB selection color input, and selection highlighting animations; single-number color input expands to equal RGB channels.
+- Added Group and Ungroup quick actions to the F3X tool dock, made selection controls accurately enable and invoke their actions, corrected Shift-based multi-selection in Explorer, and restyled the Explorer window and rows.
 - Added a saved Admin Settings corner-radius control (0–20 px, default 8 px), sanitized on the server and applied to fixed-pixel `UICorner`s throughout the Admin UI. F3X corner styling remains independent.
 
 ## Core initialization, security, and cleanup fixes
