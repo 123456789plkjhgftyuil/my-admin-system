@@ -14,3 +14,8 @@
 - Added live Settings controls that update the active TopbarPlus icon immediately, plus server-side sanitization and persistence for both values.
 - If TopbarPlus rejects an image or label update, the client restores the default value instead of leaving the saved setting out of sync with the active icon.
 - Rejects non-finite numeric IDs and overlong numeric ID strings before they reach TopbarPlus or persisted settings.
+
+## Additional script audit fixes
+
+- Fixed F3X FreeDragging surface alignment to assign the target normal as its up-vector instead of unpacking a single `Vector3` into three components, which left two basis vectors nil and could break drag alignment.
+- Corrected the bundled Roact reconciler's invalid-element errors to pass the stack level to `error()` rather than mistakenly passing it to `string.format()`.
