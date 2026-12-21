@@ -1,5 +1,12 @@
 # Changelog
 
+## F3X tool dock and Mesh Tool refinements
+
+- Removed the added Q/E quick-action entries and their action-only button handling; all dock buttons now represent selectable F3X tools.
+- Added a Horizontal rows layout toggle in Misc settings, alongside the existing row-count and tool-size controls.
+- Added a palette button next to Selection RGB that opens the same Studio color dialog and applies the selected color to F3X selection highlighting. Manual RGB entry remains supported, including single-number grayscale input.
+- Refreshed the Mesh Tool panel with a compact dark layout, clear Type/Scale/Offset controls, consistent labels and input styling, accent rules, and a prominent remove action.
+
 ## F3X visual refresh and configurable Admin UI corners
 
 - Refreshed the embedded F3X dock, tool palette, selection controls, tooltips, About pane, manual window, and export dialog with more spacious layouts, a consistent dark palette, clearer hierarchy, and hover/active feedback while preserving tool actions and behavior.
