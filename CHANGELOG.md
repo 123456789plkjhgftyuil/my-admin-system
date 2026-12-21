@@ -17,5 +17,6 @@
 
 ## Additional script audit fixes
 
-- Fixed F3X FreeDragging surface alignment to assign the target normal as its up-vector instead of unpacking a single `Vector3` into three components, which left two basis vectors nil and could break drag alignment.
+- Made the F3X FreeDragging surface-alignment basis-vector initialization explicit, removing an unbalanced-assignment warning while retaining the existing branch calculations.
 - Corrected the bundled Roact reconciler's invalid-element errors to pass the stack level to `error()` rather than mistakenly passing it to `string.format()`.
+- Fixed the `Themes.getCurrentPalette()` wrapper to read the theme controller from the shared Logic context after Startup initializes it, so dynamic Settings/theme consumers receive the live palette.
