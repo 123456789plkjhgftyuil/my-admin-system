@@ -1,5 +1,10 @@
 # Changelog
 
+## F3X visual refresh and configurable Admin UI corners
+
+- Refreshed the embedded F3X dock, tool palette, selection controls, tooltips, About pane, manual window, and export dialog with more spacious layouts, a consistent dark palette, clearer hierarchy, and hover/active feedback while preserving tool actions and behavior.
+- Added a saved Admin Settings corner-radius control (0–20 px, default 8 px), sanitized on the server and applied to fixed-pixel `UICorner`s throughout the Admin UI. F3X corner styling remains independent.
+
 ## Core initialization, security, and cleanup fixes
 
 1. **Client initialization readiness:** `AdminClientBootstrap` now marks controllers initialized only after successful loading and initialization, and marks the client APIs loaded only when the core and controllers are ready.
