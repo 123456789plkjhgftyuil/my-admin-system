@@ -2,7 +2,7 @@
 
 ## Commands panel and Studio script inspection
 
-- Fixed command lists for unranked users by adding fallback rank sections for every required command level, even when the rank catalog only contains Guest/Unranked.
+- Fixed command lists by assigning fallback sections for command levels when rank metadata is incomplete, and grouping catalog commands by their actual minimum-rank key so custom ranks (for example, овнер at GodAdmin level) get their own sub-rank section.
 - Removed the “Read only” title suffix while preserving read-only command behavior for the `cmds` command.
 - Routed Explorer double-click source requests through validated server-side Explorer node IDs for Script, LocalScript, and ModuleScript entries; added explicit server/client labels and a clear fallback when Roblox runtime security blocks source access.
 
