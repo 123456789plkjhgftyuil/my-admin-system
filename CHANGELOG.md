@@ -1,5 +1,11 @@
 # Changelog
 
+## Commands panel and Studio script inspection
+
+- Fixed command lists for unranked users by adding fallback rank sections for every required command level, even when the rank catalog only contains Guest/Unranked.
+- Removed the “Read only” title suffix while preserving read-only command behavior for the `cmds` command.
+- Routed Explorer double-click source requests through validated server-side Explorer node IDs for Script, LocalScript, and ModuleScript entries; added explicit server/client labels and a clear fallback when Roblox runtime security blocks source access.
+
 ## F3X tool dock and panel refinements
 
 - Removed the added Q/E quick-action entries and their action-only button handling; all dock buttons now represent selectable F3X tools.
